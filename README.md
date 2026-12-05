@@ -1,8 +1,5 @@
 # Starlight Solar · Atlas Eléctrico de México | Edición 2.0
 
-## Abrir en tu Mac
-Descomprime el ZIP completo y abre `index.html` con Chrome o Safari. Mantén juntas las carpetas y los archivos. Para GitHub Pages, sube el contenido de la carpeta extraída a la raíz del repositorio; conserva `.nojekyll`.
-
 ## Rediseño
 - Identidad aprobada: logotipo de Starlight Solar, marfil cálido, arena, azul suave, cobre y marino; Manrope e IBM Plex Mono (con tipografías locales de respaldo si no hay conexión).
 - Menú lateral plegable, iconos animados, tarjetas claras de aspecto translúcido, mapas y gráficas armonizados con la nueva identidad, destello diagonal y retícula reactiva.
